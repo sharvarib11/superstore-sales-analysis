@@ -2,8 +2,6 @@
 
 An end-to-end Excel analysis of 10,194 Superstore order lines (Jan 2023 – Dec 2026). The project cleans the data, builds pivot tables and a print-ready KPI dashboard, and turns the results into recommendations on discounting, product mix, regions, customer segments and returns.
 
-![Dashboard](images/dashboard.png)
-
 ## Business Questions
 
 - How much does the business sell and earn, and at what margin?
