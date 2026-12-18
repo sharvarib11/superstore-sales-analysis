@@ -86,4 +86,4 @@ Microsoft Excel (Excel Tables, pivot tables, pivot charts, formulas). Python was
 
 ## Author
 
-**[Your Name]** · MSc Data Science · [LinkedIn](https://www.linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
+**SHARVARI BHATKAR** · BSc Computer Science 
