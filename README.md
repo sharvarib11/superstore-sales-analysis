@@ -66,10 +66,11 @@ Microsoft Excel (Excel Tables, pivot tables, pivot charts, formulas). Python was
 ## Repository Contents
 
 ```
-├── Superstore_Sales_Analysis_Final.xlsx   # workbook with data, pivots and dashboard
-├── Project_Report.pdf                     # full written report
-├── images/
-│   └── dashboard.png                      # dashboard screenshot
+├── Superstore_Sales_Analysis_Final.xlsx                              # workbook with data, pivots and dashboard
+├── Superstore Sales & Profitability Analysis - Project Report.pdf    # full written report
+├── Screenshot 2026-12-16 103424.png                                  # dashboard screenshot
+├── Screenshot 2026-12-16 103442.png                                  # dashboard screenshot
+├── Screenshot 2026-12-16 103454.png                                  # dashboard screenshot
 └── README.md
 ```
 
